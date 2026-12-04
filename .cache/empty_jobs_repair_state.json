@@ -6,26 +6,26 @@
   },
   "sites/bakertilly.py": {
     "company": "bakertilly",
-    "last_empty_at": "2026-12-03T03:19:04.594810Z"
+    "last_empty_at": "2026-12-04T04:54:43.136365Z"
   },
   "sites/beenear.py": {
     "company": "Beenear",
     "last_confirmed_empty_at": "2026-10-30T19:00:54.718313Z",
-    "last_empty_at": "2026-12-03T03:19:11.218291Z",
+    "last_empty_at": "2026-12-04T04:54:48.893964Z",
     "last_repair_attempt_at": "2026-10-30T18:55:31.991205Z"
   },
   "sites/careerscenter.py": {
     "company": "careerscenter",
-    "last_empty_at": "2026-12-03T03:19:24.876673Z",
+    "last_empty_at": "2026-12-04T04:55:04.298179Z",
     "last_repair_attempt_at": "2026-11-15T19:29:53.545212Z"
   },
   "sites/cargotrack.py": {
     "company": "cargotrack",
-    "last_empty_at": "2026-12-03T03:19:25.750514Z"
+    "last_empty_at": "2026-12-04T04:55:05.273524Z"
   },
   "sites/connectgroup.py": {
     "company": "connectgroup",
-    "last_empty_at": "2026-12-03T03:19:32.713212Z"
+    "last_empty_at": "2026-12-04T04:55:13.836707Z"
   },
   "sites/consultmed.py": {
     "company": "consultmed",
@@ -35,7 +35,7 @@
   "sites/cscale.py": {
     "company": "cscale",
     "last_confirmed_empty_at": "2026-10-30T19:01:01.948754Z",
-    "last_empty_at": "2026-12-03T03:19:35.641946Z",
+    "last_empty_at": "2026-12-04T04:55:16.750597Z",
     "last_repair_attempt_at": "2026-10-30T19:00:55.477707Z"
   },
   "sites/deltatelgroup.py": {
@@ -56,12 +56,12 @@
   },
   "sites/expertmind.py": {
     "company": "expertmind",
-    "last_empty_at": "2026-12-03T03:20:00.303421Z"
+    "last_empty_at": "2026-12-04T04:55:42.823551Z"
   },
   "sites/inova.py": {
     "company": "inova",
     "last_confirmed_empty_at": "2026-10-28T19:11:39.134050Z",
-    "last_empty_at": "2026-12-03T03:20:22.254043Z",
+    "last_empty_at": "2026-12-04T04:56:05.717866Z",
     "last_repair_attempt_at": "2026-10-28T19:11:15.533775Z"
   },
   "sites/intelligentbee.py": {
@@ -75,7 +75,7 @@
   },
   "sites/ipso.py": {
     "company": "ipso",
-    "last_empty_at": "2026-12-03T03:20:49.724089Z"
+    "last_empty_at": "2026-12-04T04:56:34.876609Z"
   },
   "sites/iuliuscompany.py": {
     "company": "iuliuscompany",
@@ -85,7 +85,7 @@
   },
   "sites/kaizengaming.py": {
     "company": "KaizenGaming",
-    "last_empty_at": "2026-12-03T03:20:53.405115Z"
+    "last_empty_at": "2026-12-04T04:56:38.838851Z"
   },
   "sites/leohr.py": {
     "company": "Leohr",
@@ -101,7 +101,7 @@
   "sites/polipolmobila.py": {
     "company": "polipolmobila",
     "last_confirmed_empty_at": "2026-10-31T18:02:06.781392Z",
-    "last_empty_at": "2026-12-03T03:22:38.932022Z",
+    "last_empty_at": "2026-12-04T04:59:01.120201Z",
     "last_repair_attempt_at": "2026-10-31T18:00:34.466118Z"
   },
   "sites/ramadaiasi.py": {
@@ -126,26 +126,26 @@
   },
   "sites/softlead.py": {
     "company": "Softlead",
-    "last_empty_at": "2026-12-03T03:23:35.193461Z"
+    "last_empty_at": "2026-12-04T05:00:05.667884Z"
   },
   "sites/sonrisatechnologies.py": {
     "company": "sonrisatechnologies",
-    "last_empty_at": "2026-12-03T03:23:35.624788Z"
+    "last_empty_at": "2026-12-04T05:00:07.192989Z"
   },
   "sites/splendor.py": {
     "company": "splendor",
-    "last_empty_at": "2026-12-03T03:23:38.264516Z"
+    "last_empty_at": "2026-12-04T05:00:10.977608Z"
   },
   "sites/titanmachinery.py": {
     "company": "titanmachinery",
     "last_confirmed_empty_at": "2026-10-25T17:24:48.137931Z",
-    "last_empty_at": "2026-12-03T03:23:43.845098Z",
+    "last_empty_at": "2026-12-04T05:00:17.371138Z",
     "last_repair_attempt_at": "2026-10-25T17:22:46.706920Z"
   },
   "sites/trencadis.py": {
     "company": "trencadis",
     "last_confirmed_empty_at": "2026-10-26T19:48:30.867733Z",
-    "last_empty_at": "2026-12-03T03:23:45.300794Z",
+    "last_empty_at": "2026-12-04T05:00:18.858863Z",
     "last_repair_attempt_at": "2026-10-26T19:39:26.194306Z"
   }
 }
