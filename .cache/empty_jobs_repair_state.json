@@ -29,8 +29,9 @@
   },
   "sites/consultmed.py": {
     "company": "consultmed",
-    "last_empty_at": "2026-11-27T22:25:07.797239Z",
-    "last_repair_attempt_at": "2026-11-27T22:25:07.797239Z"
+    "last_confirmed_empty_at": "2026-12-12T06:57:09.775469Z",
+    "last_empty_at": "2026-12-12T06:57:09.775469Z",
+    "last_repair_attempt_at": "2026-12-12T06:57:00.295979Z"
   },
   "sites/cscale.py": {
     "company": "cscale",
@@ -79,9 +80,9 @@
   },
   "sites/iuliuscompany.py": {
     "company": "iuliuscompany",
-    "last_confirmed_empty_at": "2026-11-26T22:40:32.775073Z",
-    "last_empty_at": "2026-11-26T22:40:32.775073Z",
-    "last_repair_attempt_at": "2026-11-26T22:40:20.830213Z"
+    "last_confirmed_empty_at": "2026-12-12T06:56:59.161648Z",
+    "last_empty_at": "2026-12-12T06:56:59.161648Z",
+    "last_repair_attempt_at": "2026-12-12T06:51:43.622129Z"
   },
   "sites/kaizengaming.py": {
     "company": "KaizenGaming",
