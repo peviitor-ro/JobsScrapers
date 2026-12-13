@@ -6,26 +6,26 @@
   },
   "sites/bakertilly.py": {
     "company": "bakertilly",
-    "last_empty_at": "2026-12-12T19:06:45.632721Z"
+    "last_empty_at": "2026-12-13T18:41:25.914217Z"
   },
   "sites/beenear.py": {
     "company": "Beenear",
     "last_confirmed_empty_at": "2026-10-30T19:00:54.718313Z",
-    "last_empty_at": "2026-12-12T19:06:52.490744Z",
+    "last_empty_at": "2026-12-13T18:41:34.477424Z",
     "last_repair_attempt_at": "2026-10-30T18:55:31.991205Z"
   },
   "sites/careerscenter.py": {
     "company": "careerscenter",
-    "last_empty_at": "2026-12-12T19:07:08.239053Z",
+    "last_empty_at": "2026-12-13T18:41:51.032372Z",
     "last_repair_attempt_at": "2026-11-15T19:29:53.545212Z"
   },
   "sites/cargotrack.py": {
     "company": "cargotrack",
-    "last_empty_at": "2026-12-12T19:07:09.396255Z"
+    "last_empty_at": "2026-12-13T18:41:52.247147Z"
   },
   "sites/connectgroup.py": {
     "company": "connectgroup",
-    "last_empty_at": "2026-12-12T19:07:17.586700Z"
+    "last_empty_at": "2026-12-13T18:42:01.484755Z"
   },
   "sites/consultmed.py": {
     "company": "consultmed",
@@ -36,13 +36,13 @@
   "sites/cscale.py": {
     "company": "cscale",
     "last_confirmed_empty_at": "2026-10-30T19:01:01.948754Z",
-    "last_empty_at": "2026-12-12T19:07:20.956762Z",
+    "last_empty_at": "2026-12-13T18:42:05.434660Z",
     "last_repair_attempt_at": "2026-10-30T19:00:55.477707Z"
   },
   "sites/deltatelgroup.py": {
     "company": "deltatelgroup",
     "last_confirmed_empty_at": "2026-10-29T19:27:45.006957Z",
-    "last_empty_at": "2026-11-19T12:21:41.679265Z",
+    "last_empty_at": "2026-12-13T18:42:32.697384Z",
     "last_repair_attempt_at": "2026-10-29T19:21:59.180308Z"
   },
   "sites/dualit.py": {
@@ -57,12 +57,12 @@
   },
   "sites/expertmind.py": {
     "company": "expertmind",
-    "last_empty_at": "2026-12-12T19:07:47.440164Z"
+    "last_empty_at": "2026-12-13T18:42:55.367515Z"
   },
   "sites/inova.py": {
     "company": "inova",
     "last_confirmed_empty_at": "2026-10-28T19:11:39.134050Z",
-    "last_empty_at": "2026-12-12T19:08:09.772470Z",
+    "last_empty_at": "2026-12-13T18:43:18.793338Z",
     "last_repair_attempt_at": "2026-10-28T19:11:15.533775Z"
   },
   "sites/intelligentbee.py": {
@@ -76,7 +76,7 @@
   },
   "sites/ipso.py": {
     "company": "ipso",
-    "last_empty_at": "2026-12-12T19:08:37.413114Z"
+    "last_empty_at": "2026-12-13T18:43:49.137228Z"
   },
   "sites/iuliuscompany.py": {
     "company": "iuliuscompany",
@@ -86,7 +86,7 @@
   },
   "sites/kaizengaming.py": {
     "company": "KaizenGaming",
-    "last_empty_at": "2026-12-12T19:08:43.767210Z"
+    "last_empty_at": "2026-12-13T18:43:53.637368Z"
   },
   "sites/leohr.py": {
     "company": "Leohr",
@@ -101,12 +101,12 @@
   },
   "sites/orange.py": {
     "company": "Orange",
-    "last_empty_at": "2026-12-12T19:10:42.732418Z"
+    "last_empty_at": "2026-12-13T18:45:18.619450Z"
   },
   "sites/polipolmobila.py": {
     "company": "polipolmobila",
     "last_confirmed_empty_at": "2026-10-31T18:02:06.781392Z",
-    "last_empty_at": "2026-12-12T19:10:51.880883Z",
+    "last_empty_at": "2026-12-13T18:45:28.785518Z",
     "last_repair_attempt_at": "2026-10-31T18:00:34.466118Z"
   },
   "sites/ramadaiasi.py": {
@@ -131,26 +131,26 @@
   },
   "sites/softlead.py": {
     "company": "Softlead",
-    "last_empty_at": "2026-12-12T19:12:03.761100Z"
+    "last_empty_at": "2026-12-13T18:47:39.839087Z"
   },
   "sites/sonrisatechnologies.py": {
     "company": "sonrisatechnologies",
-    "last_empty_at": "2026-12-12T19:12:05.003255Z"
+    "last_empty_at": "2026-12-13T18:47:40.580685Z"
   },
   "sites/splendor.py": {
     "company": "splendor",
-    "last_empty_at": "2026-12-12T19:12:09.919216Z"
+    "last_empty_at": "2026-12-13T18:47:46.337650Z"
   },
   "sites/titanmachinery.py": {
     "company": "titanmachinery",
     "last_confirmed_empty_at": "2026-10-25T17:24:48.137931Z",
-    "last_empty_at": "2026-12-12T19:12:16.522932Z",
+    "last_empty_at": "2026-12-13T18:47:53.304049Z",
     "last_repair_attempt_at": "2026-10-25T17:22:46.706920Z"
   },
   "sites/trencadis.py": {
     "company": "trencadis",
     "last_confirmed_empty_at": "2026-10-26T19:48:30.867733Z",
-    "last_empty_at": "2026-12-12T19:12:18.305457Z",
+    "last_empty_at": "2026-12-13T18:47:55.020084Z",
     "last_repair_attempt_at": "2026-10-26T19:39:26.194306Z"
   }
 }
