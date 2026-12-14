@@ -6,26 +6,26 @@
   },
   "sites/bakertilly.py": {
     "company": "bakertilly",
-    "last_empty_at": "2026-12-13T18:41:25.914217Z"
+    "last_empty_at": "2026-12-14T20:14:23.503102Z"
   },
   "sites/beenear.py": {
     "company": "Beenear",
     "last_confirmed_empty_at": "2026-10-30T19:00:54.718313Z",
-    "last_empty_at": "2026-12-13T18:41:34.477424Z",
+    "last_empty_at": "2026-12-14T20:14:30.598245Z",
     "last_repair_attempt_at": "2026-10-30T18:55:31.991205Z"
   },
   "sites/careerscenter.py": {
     "company": "careerscenter",
-    "last_empty_at": "2026-12-13T18:41:51.032372Z",
+    "last_empty_at": "2026-12-14T20:14:46.632030Z",
     "last_repair_attempt_at": "2026-11-15T19:29:53.545212Z"
   },
   "sites/cargotrack.py": {
     "company": "cargotrack",
-    "last_empty_at": "2026-12-13T18:41:52.247147Z"
+    "last_empty_at": "2026-12-14T20:14:47.512156Z"
   },
   "sites/connectgroup.py": {
     "company": "connectgroup",
-    "last_empty_at": "2026-12-13T18:42:01.484755Z"
+    "last_empty_at": "2026-12-14T20:14:56.743536Z"
   },
   "sites/consultmed.py": {
     "company": "consultmed",
@@ -36,7 +36,7 @@
   "sites/cscale.py": {
     "company": "cscale",
     "last_confirmed_empty_at": "2026-10-30T19:01:01.948754Z",
-    "last_empty_at": "2026-12-13T18:42:05.434660Z",
+    "last_empty_at": "2026-12-14T20:15:00.352643Z",
     "last_repair_attempt_at": "2026-10-30T19:00:55.477707Z"
   },
   "sites/deltatelgroup.py": {
@@ -57,12 +57,12 @@
   },
   "sites/expertmind.py": {
     "company": "expertmind",
-    "last_empty_at": "2026-12-13T18:42:55.367515Z"
+    "last_empty_at": "2026-12-14T20:15:28.247545Z"
   },
   "sites/inova.py": {
     "company": "inova",
     "last_confirmed_empty_at": "2026-10-28T19:11:39.134050Z",
-    "last_empty_at": "2026-12-13T18:43:18.793338Z",
+    "last_empty_at": "2026-12-14T20:15:51.537656Z",
     "last_repair_attempt_at": "2026-10-28T19:11:15.533775Z"
   },
   "sites/intelligentbee.py": {
@@ -76,7 +76,7 @@
   },
   "sites/ipso.py": {
     "company": "ipso",
-    "last_empty_at": "2026-12-13T18:43:49.137228Z"
+    "last_empty_at": "2026-12-14T20:16:20.360434Z"
   },
   "sites/iuliuscompany.py": {
     "company": "iuliuscompany",
@@ -86,7 +86,7 @@
   },
   "sites/kaizengaming.py": {
     "company": "KaizenGaming",
-    "last_empty_at": "2026-12-13T18:43:53.637368Z"
+    "last_empty_at": "2026-12-14T20:16:24.381129Z"
   },
   "sites/leohr.py": {
     "company": "Leohr",
@@ -101,12 +101,12 @@
   },
   "sites/orange.py": {
     "company": "Orange",
-    "last_empty_at": "2026-12-13T18:45:18.619450Z"
+    "last_empty_at": "2026-12-14T20:17:58.060196Z"
   },
   "sites/polipolmobila.py": {
     "company": "polipolmobila",
     "last_confirmed_empty_at": "2026-10-31T18:02:06.781392Z",
-    "last_empty_at": "2026-12-13T18:45:28.785518Z",
+    "last_empty_at": "2026-12-14T20:18:08.953816Z",
     "last_repair_attempt_at": "2026-10-31T18:00:34.466118Z"
   },
   "sites/ramadaiasi.py": {
@@ -131,26 +131,26 @@
   },
   "sites/softlead.py": {
     "company": "Softlead",
-    "last_empty_at": "2026-12-13T18:47:39.839087Z"
+    "last_empty_at": "2026-12-14T20:19:13.186130Z"
   },
   "sites/sonrisatechnologies.py": {
     "company": "sonrisatechnologies",
-    "last_empty_at": "2026-12-13T18:47:40.580685Z"
+    "last_empty_at": "2026-12-14T20:19:13.607698Z"
   },
   "sites/splendor.py": {
     "company": "splendor",
-    "last_empty_at": "2026-12-13T18:47:46.337650Z"
+    "last_empty_at": "2026-12-14T20:19:18.066621Z"
   },
   "sites/titanmachinery.py": {
     "company": "titanmachinery",
     "last_confirmed_empty_at": "2026-10-25T17:24:48.137931Z",
-    "last_empty_at": "2026-12-13T18:47:53.304049Z",
+    "last_empty_at": "2026-12-14T20:19:24.622011Z",
     "last_repair_attempt_at": "2026-10-25T17:22:46.706920Z"
   },
   "sites/trencadis.py": {
     "company": "trencadis",
     "last_confirmed_empty_at": "2026-10-26T19:48:30.867733Z",
-    "last_empty_at": "2026-12-13T18:47:55.020084Z",
+    "last_empty_at": "2026-12-14T20:19:26.047443Z",
     "last_repair_attempt_at": "2026-10-26T19:39:26.194306Z"
   }
 }
