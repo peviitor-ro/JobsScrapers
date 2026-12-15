@@ -27,12 +27,24 @@ class saladboxScraper(BS4Scraper):
         
     def get_response(self):
         self._set_headers()
-        try:
-            response = requests.get(self.url, headers=self.DEFAULT_HEADERS, verify=False, timeout=30)
-            self.soup = BeautifulSoup(response.content, 'lxml')
-        except requests.exceptions.RequestException:
-            response = requests.get(self.wayback_url, headers=self.DEFAULT_HEADERS, verify=False, timeout=30)
-            self.soup = BeautifulSoup(response.content, 'lxml')
+        soup = None
+        for _ in range(3):
+            for source_url in (self.wayback_url, self.url):
+                try:
+                    response = requests.get(source_url, headers=self.DEFAULT_HEADERS, verify=False, timeout=60)
+                    soup = BeautifulSoup(response.content, 'lxml')
+                except requests.exceptions.RequestException:
+                    continue
+                if soup and soup.find_all(class_='career-position-link js-open-career-detail-modal'):
+                    self.soup = soup
+                    return
+                if soup and soup.find_all(class_='career-position-link'):
+                    self.soup = soup
+                    return
+        if soup is not None:
+            self.soup = soup
+        else:
+            self.soup = BeautifulSoup('', 'lxml')
     
     def scrape_jobs(self):
         """

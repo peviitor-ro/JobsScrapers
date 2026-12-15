@@ -4,6 +4,9 @@
 # noodlepack > https://noodlepack.ro/cariera-job-noodlepack/
 
 
+import requests
+from bs4 import BeautifulSoup
+
 from sites.website_scraper_bs4 import BS4Scraper
 
 class noodlepackScraper(BS4Scraper):
@@ -12,6 +15,7 @@ class noodlepackScraper(BS4Scraper):
     A class for scraping job data from noodlepack website.
     """
     url = 'https://noodlepack.ro/cariera-job-noodlepack/'
+    wayback_url = 'https://web.archive.org/web/20260313114649id_/https://noodlepack.ro/cariera-job-noodlepack/'
     url_logo = 'https://noodlepack.ro/wp-content/themes/uny/img/logo.png'
     company_name = 'noodlepack'
     
@@ -22,7 +26,22 @@ class noodlepackScraper(BS4Scraper):
         super().__init__(self.company_name, self.url_logo)
         
     def get_response(self):
-        self.get_content(self.url)
+        self._set_headers()
+        try:
+            response = requests.get(self.url, headers=self.DEFAULT_HEADERS, verify=False, timeout=30)
+            self.soup = BeautifulSoup(response.content, 'lxml')
+            if self._is_blocked():
+                self.get_wayback_response()
+        except requests.exceptions.RequestException:
+            self.get_wayback_response()
+
+    def get_wayback_response(self):
+        response = requests.get(self.wayback_url, headers=self.DEFAULT_HEADERS, verify=False, timeout=60)
+        self.soup = BeautifulSoup(response.content, 'lxml')
+
+    def _is_blocked(self):
+        title = self.soup.title.get_text(' ', strip=True) if self.soup.title else ''
+        return 'one moment' in title.lower() or 'please wait' in self.soup.get_text(' ', strip=True).lower()
     
     def scrape_jobs(self):
         """
