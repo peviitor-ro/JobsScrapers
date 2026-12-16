@@ -11,21 +11,21 @@
   "sites/beenear.py": {
     "company": "Beenear",
     "last_confirmed_empty_at": "2026-10-30T19:00:54.718313Z",
-    "last_empty_at": "2026-12-15T23:57:45.555368Z",
+    "last_empty_at": "2026-12-16T15:00:09.893983Z",
     "last_repair_attempt_at": "2026-10-30T18:55:31.991205Z"
   },
   "sites/careerscenter.py": {
     "company": "careerscenter",
-    "last_empty_at": "2026-12-15T23:58:01.418596Z",
+    "last_empty_at": "2026-12-16T15:00:28.387748Z",
     "last_repair_attempt_at": "2026-11-15T19:29:53.545212Z"
   },
   "sites/cargotrack.py": {
     "company": "cargotrack",
-    "last_empty_at": "2026-12-15T23:58:02.305287Z"
+    "last_empty_at": "2026-12-16T15:00:29.385660Z"
   },
   "sites/connectgroup.py": {
     "company": "connectgroup",
-    "last_empty_at": "2026-12-15T23:58:10.187876Z"
+    "last_empty_at": "2026-12-16T15:00:38.093831Z"
   },
   "sites/consultmed.py": {
     "company": "consultmed",
@@ -36,7 +36,7 @@
   "sites/cscale.py": {
     "company": "cscale",
     "last_confirmed_empty_at": "2026-10-30T19:01:01.948754Z",
-    "last_empty_at": "2026-12-15T23:58:13.392199Z",
+    "last_empty_at": "2026-12-16T15:00:41.842415Z",
     "last_repair_attempt_at": "2026-10-30T19:00:55.477707Z"
   },
   "sites/deltatelgroup.py": {
@@ -57,12 +57,12 @@
   },
   "sites/expertmind.py": {
     "company": "expertmind",
-    "last_empty_at": "2026-12-15T23:58:38.326978Z"
+    "last_empty_at": "2026-12-16T15:01:07.758610Z"
   },
   "sites/inova.py": {
     "company": "inova",
     "last_confirmed_empty_at": "2026-10-28T19:11:39.134050Z",
-    "last_empty_at": "2026-12-15T23:59:00.888960Z",
+    "last_empty_at": "2026-12-16T15:01:31.454765Z",
     "last_repair_attempt_at": "2026-10-28T19:11:15.533775Z"
   },
   "sites/intelligentbee.py": {
@@ -76,7 +76,7 @@
   },
   "sites/ipso.py": {
     "company": "ipso",
-    "last_empty_at": "2026-12-15T23:59:29.126457Z"
+    "last_empty_at": "2026-12-16T15:02:01.622818Z"
   },
   "sites/iuliuscompany.py": {
     "company": "iuliuscompany",
@@ -86,12 +86,16 @@
   },
   "sites/kaizengaming.py": {
     "company": "KaizenGaming",
-    "last_empty_at": "2026-12-15T23:59:32.825332Z"
+    "last_empty_at": "2026-12-16T15:02:06.037335Z"
   },
   "sites/leohr.py": {
     "company": "Leohr",
     "last_empty_at": "2026-11-27T23:10:10.606892Z",
     "last_repair_attempt_at": "2026-11-27T23:10:10.606892Z"
+  },
+  "sites/mennekes.py": {
+    "company": "mennekes",
+    "last_empty_at": "2026-12-16T15:02:19.472575Z"
   },
   "sites/nolimits.py": {
     "company": "Nolimits",
@@ -101,12 +105,12 @@
   },
   "sites/orange.py": {
     "company": "Orange",
-    "last_empty_at": "2026-12-16T00:01:45.303237Z"
+    "last_empty_at": "2026-12-16T15:03:42.800090Z"
   },
   "sites/polipolmobila.py": {
     "company": "polipolmobila",
     "last_confirmed_empty_at": "2026-10-31T18:02:06.781392Z",
-    "last_empty_at": "2026-12-16T00:01:54.757382Z",
+    "last_empty_at": "2026-12-16T15:03:52.634430Z",
     "last_repair_attempt_at": "2026-10-31T18:00:34.466118Z"
   },
   "sites/ramadaiasi.py": {
@@ -131,26 +135,26 @@
   },
   "sites/softlead.py": {
     "company": "Softlead",
-    "last_empty_at": "2026-12-16T00:03:00.296365Z"
+    "last_empty_at": "2026-12-16T15:05:04.818977Z"
   },
   "sites/sonrisatechnologies.py": {
     "company": "sonrisatechnologies",
-    "last_empty_at": "2026-12-16T00:03:00.624313Z"
+    "last_empty_at": "2026-12-16T15:05:05.350633Z"
   },
   "sites/splendor.py": {
     "company": "splendor",
-    "last_empty_at": "2026-12-16T00:03:04.829409Z"
+    "last_empty_at": "2026-12-16T15:05:09.684279Z"
   },
   "sites/titanmachinery.py": {
     "company": "titanmachinery",
     "last_confirmed_empty_at": "2026-10-25T17:24:48.137931Z",
-    "last_empty_at": "2026-12-16T00:03:10.757496Z",
+    "last_empty_at": "2026-12-16T15:05:16.723407Z",
     "last_repair_attempt_at": "2026-10-25T17:22:46.706920Z"
   },
   "sites/trencadis.py": {
     "company": "trencadis",
     "last_confirmed_empty_at": "2026-10-26T19:48:30.867733Z",
-    "last_empty_at": "2026-12-16T00:03:12.444200Z",
+    "last_empty_at": "2026-12-16T15:05:18.640863Z",
     "last_repair_attempt_at": "2026-10-26T19:39:26.194306Z"
   }
 }
