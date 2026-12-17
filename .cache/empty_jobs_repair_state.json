@@ -45,11 +45,6 @@
     "last_empty_at": "2026-12-13T18:42:32.697384Z",
     "last_repair_attempt_at": "2026-10-29T19:21:59.180308Z"
   },
-  "sites/dualit.py": {
-    "company": "dualit",
-    "last_empty_at": "2026-11-27T22:40:08.626564Z",
-    "last_repair_attempt_at": "2026-11-27T22:40:08.626564Z"
-  },
   "sites/elytishospital.py": {
     "company": "elytishospital",
     "last_empty_at": "2026-11-27T22:55:09.549539Z",
@@ -90,8 +85,8 @@
   },
   "sites/leohr.py": {
     "company": "Leohr",
-    "last_empty_at": "2026-11-27T23:10:10.606892Z",
-    "last_repair_attempt_at": "2026-11-27T23:10:10.606892Z"
+    "last_empty_at": "2026-12-17T18:52:01.627549Z",
+    "last_repair_attempt_at": "2026-12-17T18:52:01.627549Z"
   },
   "sites/mennekes.py": {
     "company": "mennekes",
