@@ -112,10 +112,6 @@
     "last_empty_at": "2026-12-19T09:50:31.446051Z",
     "last_repair_attempt_at": "2026-10-31T18:00:34.466118Z"
   },
-  "sites/ramadaiasi.py": {
-    "company": "ramadaiasi",
-    "last_empty_at": "2026-11-19T12:25:09.227439Z"
-  },
   "sites/rervest.py": {
     "company": "rervest",
     "last_empty_at": "2026-11-11T11:41:25.072144Z",

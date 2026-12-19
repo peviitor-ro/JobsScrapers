@@ -18,6 +18,7 @@ class ramadaiasiScraper(BS4Scraper):
     fetch_url = 'https://www.ramadaiasi.ro/cariere/'
     url_logo = 'https://raw.githubusercontent.com/peviitor-ro/firme-peviitor/main/assets/ramadaiasi.png'
     company_name = 'ramadaiasi'
+    jobs_selector = '#content-section-1 > div > div:nth-child(1) > p'
     
     def __init__(self):
         """
@@ -31,10 +32,12 @@ class ramadaiasiScraper(BS4Scraper):
         for attempt in range(max_retries):
             try:
                 self.get_content(self.fetch_url)
-                return
+                if self.get_jobs_elements('css_', self.jobs_selector):
+                    return
             except requests.exceptions.RequestException:
                 if attempt == max_retries - 1:
                     raise
+            if attempt < max_retries - 1:
                 time.sleep(2 ** attempt)
     
     def scrape_jobs(self):
@@ -42,7 +45,7 @@ class ramadaiasiScraper(BS4Scraper):
         Scrape job data from ramadaiasi website.
         """
 
-        job_elements = self.get_jobs_elements('css_', '#content-section-1 > div > div:nth-child(1) > p')
+        job_elements = self.get_jobs_elements('css_', self.jobs_selector)
         job_texts = self.get_jobs_details_text(job_elements)
 
         self.job_titles = []
