@@ -1,46 +1,59 @@
 #
 #
 #
-# connectgroup > https://www.connectgroup.com/en/vacancies/roemeni%C3%AB
+# connectgroup > https://www.connectgroup.com/careers/?_country=Romania
 
 from sites.website_scraper_bs4 import BS4Scraper
 
 class connectgroupScraper(BS4Scraper):
-    
+
     """
     A class for scraping job data from connectgroup website.
     """
-    url = 'https://www.connectgroup.com/en/vacancies/roemeni%C3%AB'
+    url = 'https://www.connectgroup.com/careers/?_country=Romania'
     url_logo = 'https://www.connectgroup.com/images/logo-connectgroup.svg'
     company_name = 'connectgroup'
-    
+
     def __init__(self):
         """
         Initialize the BS4Scraper class.
         """
         super().__init__(self.company_name, self.url_logo)
-        
+
     def get_response(self):
         self.get_content(self.url)
-    
+
     def scrape_jobs(self):
         """
         Scrape job data from connectgroup website.
         """
+        job_cards = self.get_jobs_elements('css_', 'article.vacancie')
 
-        job_titles_elements = self.get_jobs_elements('class_', 'job__text__title')
-        job_countries_elements = self.get_jobs_elements('class_', 'job__text__country')
-        job_urls_elements = self.get_jobs_elements('class_', "job")
-        
-        self.job_titles = self.get_jobs_details_text(job_titles_elements)[:-1]
-        self.job_countries = self.get_jobs_details_text(job_countries_elements)[:-1]
-        self.job_urls = [job_url.replace("ë", "%C3%AB") for job_url in self.get_jobs_details_href(job_urls_elements)[:-1]]
+        self.job_titles = []
+        self.job_countries = []
+        self.job_urls = []
+
+        for card in job_cards:
+            title_el = card.select_one('.post_title')
+            country_el = card.select_one('.usg_post_custom_field_1 .w-post-elm-value')
+            url_el = card.select_one('.w-grid-item-anchor')
+
+            if not title_el or not url_el:
+                continue
+
+            title = ' '.join(title_el.get_text(strip=True).split())
+            country = ' '.join(country_el.get_text(strip=True).split()) if country_el else 'Romania'
+            job_url = url_el.get('href', '')
+
+            self.job_titles.append(title)
+            self.job_countries.append(country)
+            self.job_urls.append(job_url)
 
         self.format_data()
-        
+
     def sent_to_future(self):
         self.send_to_viitor()
-    
+
     def return_data(self):
         self.get_response()
         self.scrape_jobs()
@@ -58,6 +71,3 @@ if __name__ == "__main__":
     connectgroup.get_response()
     connectgroup.scrape_jobs()
     connectgroup.sent_to_future()
-    
-    
-
