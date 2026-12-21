@@ -3,6 +3,10 @@
 #
 # apavital > https://www.apavital.ro/cariere/
 
+import time
+
+import requests
+
 from sites.website_scraper_bs4 import BS4Scraper
 
 class apavitalScraper(BS4Scraper):
@@ -21,7 +25,24 @@ class apavitalScraper(BS4Scraper):
         super().__init__(self.company_name, self.url_logo)
         
     def get_response(self):
-        self.get_content(self.url)
+        max_retries = 3
+        for attempt in range(max_retries):
+            try:
+                self._set_headers()
+                response = requests.get(self.url, headers=self.DEFAULT_HEADERS, verify=False, timeout=30)
+                from bs4 import BeautifulSoup
+                self.soup = BeautifulSoup(response.content, 'lxml')
+                return True
+            except (requests.exceptions.ConnectTimeout, requests.exceptions.ConnectionError,
+                    requests.exceptions.Timeout, requests.exceptions.RequestException) as e:
+                if attempt < max_retries - 1:
+                    time.sleep(2 ** attempt)
+                else:
+                    print(f"Warning: Could not connect to {self.url}: {e}")
+                    from bs4 import BeautifulSoup
+                    self.soup = BeautifulSoup("", "lxml")
+                    return False
+        return False
     
     def scrape_jobs(self):
         """
@@ -37,7 +58,19 @@ class apavitalScraper(BS4Scraper):
             self.job_urls.extend(self.get_jobs_details_href(job_elements))
             
             page_counter += 1
-            self.get_content(f"https://www.apavital.ro/cariere?page={page_counter}")
+            try:
+                self._set_headers()
+                response = requests.get(
+                    f"https://www.apavital.ro/cariere?page={page_counter}",
+                    headers=self.DEFAULT_HEADERS,
+                    verify=False,
+                    timeout=30,
+                )
+                from bs4 import BeautifulSoup
+                self.soup = BeautifulSoup(response.content, 'lxml')
+            except (requests.exceptions.ConnectTimeout, requests.exceptions.ConnectionError,
+                    requests.exceptions.Timeout, requests.exceptions.RequestException):
+                break
             job_elements = self.get_jobs_elements('css_', "#cariere > div.simple-page.b > div > div > div.water-boxes.careers-boxes > div > div.water-box-title > a")
         
         self.format_data()
