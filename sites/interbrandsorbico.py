@@ -40,17 +40,31 @@ class InterbrandsOrbicoScraper(SeleniumScraper):
         """
         super().__init__(self.company_name, self.url_logo)
         self.driver()
+        self.set_expected_wait()
+        self.html_content = None
         
     def get_response(self):
         self.open_website(self.url)
+        try:
+            self.expected_wait.until(EC.presence_of_element_located((By.TAG_NAME, 'body')))
+        except Exception:
+            pass
         time.sleep(5)
-        self.html_content = self.driver.page_source
+        self.html_content = self.driver.page_source or ''
+        if not self.html_content.strip():
+            self.open_website(self.url)
+            time.sleep(5)
+            self.html_content = self.driver.page_source or ''
         
     def scrape_jobs(self):
         """
         Scrape job data from InterbrandsOrbico website.
         """
-        soup = BeautifulSoup(self.html_content, 'lxml')
+        soup = BeautifulSoup(self.html_content or '', 'lxml')
+        if not self.html_content or not self.html_content.strip():
+            print(f"Warning: {self.company_name} page content is empty. Skipping scrape.")
+            self.format_data()
+            return
         
         self.job_titles = []
         self.job_cities = []
