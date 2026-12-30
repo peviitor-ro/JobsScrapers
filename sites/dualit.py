@@ -5,6 +5,7 @@
 
 import ast
 import re
+from collections import deque
 
 import requests
 from bs4 import BeautifulSoup
@@ -38,18 +39,59 @@ class dualitScraper(BS4Scraper):
         self.soup = BeautifulSoup(response.content, 'lxml')
 
     def solve_challenge(self, html):
-        path = re.search(r"J='([^']+)'", html).group(1)
-        ts = re.search(r"'ts','([^']+)'", html).group(1)
-        pdata = re.search(r"r='([^']+)'", html).group(1)
-        first = self.evaluate_js_expression(re.search(r'F=\+(\(.*?\)),X=', html).group(1))
-        second = self.evaluate_js_expression(re.search(r'L=\+(\(.*?\)),e=', html).group(1))
+        strings = deque(ast.literal_eval('[' + re.search(r'var Q=\[(.*?)\];', html).group(1) + ']'))
+        offsets = dict(re.findall(r'(\w+):(0x[0-9a-f]+)', re.search(r'var a0A=\{([^}]+)\}', html).group(1)))
+        target = int(re.search(r'\}\(a0D,(0x[0-9a-f]+)\)', html).group(1), 16)
+
+        def js_parse_int(value):
+            match = re.match(r'[+-]?\d+', value.strip())
+            return int(match.group()) if match else 0
+
+        def lookup(index):
+            offset = int(index, 16) if isinstance(index, str) else index
+            return strings[offset - 0xa2]
+
+        def check():
+            return (
+                -js_parse_int(lookup(offsets['h']))
+                + js_parse_int(lookup(0xbc)) / 2 * (js_parse_int(lookup(0xa6)) / 3)
+                + js_parse_int(lookup(0xda)) / 4 * (js_parse_int(lookup(0xbf)) / 5)
+                - js_parse_int(lookup(0xca)) / 6
+                - js_parse_int(lookup(0xc7)) / 7
+                + js_parse_int(lookup(offsets['u'])) / 8 * (js_parse_int(lookup(0xb9)) / 9)
+                - js_parse_int(lookup(offsets['D'])) / 10 * (js_parse_int(lookup(offsets['E'])) / 11)
+            )
+
+        for _ in range(len(strings)):
+            if abs(check() - target) < 1e-6:
+                break
+            strings.append(strings.popleft())
+
+        consts = dict(re.findall(r'(\w+):(0x[0-9a-f]+)', re.search(r'var a0x=\{([^}]+)\}', html).group(1)))
+
+        def resolve_string(expression):
+            expression = re.sub(r'a0x\.(\w+)', lambda m: consts[m.group(1)], expression)
+            return ''.join(
+                match.group(1) or match.group(2) or lookup(match.group(3))
+                for match in re.finditer(r"'([^']*)'|\"([^\"]*)\"|z\((0x[0-9a-f]+)\)", expression)
+            )
+
+        path = re.search(r"K='([^']+)'", html).group(1)
+        ts = re.search(r"'ts','(\d+)'", html).group(1)
+        pdata = re.search(r"d='([^']+)'", html).group(1)
+        job_id = resolve_string(re.search(r"O\['name'\]='id',O\[[^\]]+\]=([^,]+),", html).group(1))
+        wsidchk = (
+            self.evaluate_js_expression(re.search(r'u=\+(\(\(.*?\)\)),D=', html).group(1))
+            + self.evaluate_js_expression(re.search(r'w=\+(\(\(.*?\)\)),F=', html).group(1))
+        )
         parsed_url = urlparse(self.url)
         self.session.get(
             f"{parsed_url.scheme}://{parsed_url.netloc}{path}",
             params={
-                'wsidchk': first + second,
-                'pdata': pdata,
+                'id': job_id,
                 'ts': ts,
+                'wsidchk': wsidchk,
+                'pdata': pdata,
                 'cttl': '0',
             },
             verify=False,
